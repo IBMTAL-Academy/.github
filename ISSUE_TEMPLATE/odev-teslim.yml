@@ -1,0 +1,41 @@
+name: "Ders Ödevi / Uygulama Teslimi"
+description: "Haftalık ders uygulaması veya ödev teslim kaydı oluştur"
+title: "[ÖDEV] "
+labels: ["tip: ödev", "durum: incelemede"]
+body:
+  - type: dropdown
+    id: ders
+    attributes:
+      label: "Ders"
+      options:
+        - "Nesne Tabanlı Programlama (C#)"
+        - "Bilişim Teknolojileri Temelleri"
+        - "Robotik ve Kodlama"
+        - "Web Tasarım ve Programlama"
+        - "Siber Güvenlik"
+    validations:
+      required: true
+
+  - type: input
+    id: ogrenci
+    attributes:
+      label: "Öğrenci Adı, Numarası ve Sınıfı"
+      placeholder: "Örn: Ad Soyad - 123 - 10/A"
+    validations:
+      required: true
+
+  - type: input
+    id: link
+    attributes:
+      label: "Pull Request / Commit / Depo Bağlantısı"
+      placeholder: "https://github.com/IBMTAL-Academy/..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: aciklama
+    attributes:
+      label: "Yapılan Çalışmanın Özeti"
+      placeholder: "Hangi isterleri tamamladın? Ekran görüntüsü veya çıktı ekleyebilirsin."
+    validations:
+      required: true
