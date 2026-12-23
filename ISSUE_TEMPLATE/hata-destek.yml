@@ -1,0 +1,28 @@
+name: "Kod Hatası / Ders Destek Talebi"
+description: "Takıldığın bir hata veya konu için destek iste"
+title: "[DESTEK] "
+labels: ["tip: destek"]
+body:
+  - type: input
+    id: konu
+    attributes:
+      label: "İlgili Ders veya Proje"
+      placeholder: "Örn: NTP - Kalıtım / Mini-Sumo QTR Sensör"
+    validations:
+      required: true
+
+  - type: textarea
+    id: beklenen
+    attributes:
+      label: "Ne Yapmaya Çalışıyordun?"
+      placeholder: "Beklenen davranışı ve neyin çalışmadığını anlat."
+    validations:
+      required: true
+
+  - type: textarea
+    id: hata
+    attributes:
+      label: "Hata Mesajı / Kod Parçası"
+      render: text
+    validations:
+      required: false
