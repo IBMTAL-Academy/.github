@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#081c27"/>
+      <stop offset="100%" stop-color="#1b2440"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#e4b8ff" stroke-opacity="0.065" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <style>
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    .p { animation: pulse 2.2s ease-in-out infinite; }
+  </style>
+  <rect width="1200" height="220" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="220" rx="18" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="218" rx="17" stroke="#e4b8ff" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <circle class="p" cx="62" cy="54" r="5" fill="#e4b8ff"/>
+  <text x="78" y="59" fill="#e4b8ff" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="2">İBMTAL ACADEMY · DERS MATERYALLERİ</text>
+  <text x="56" y="120" fill="#f7f8f1" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-1">Nesne Tabanlı Programlama <tspan fill="#cbfb57">(C#)</tspan></text>
+  <text x="56" y="160" fill="#aec4c7" font-family="Segoe UI, Arial, sans-serif" font-size="17">Kapsülleme, kalıtım, çok biçimlilik çalışma soruları ve proje rehberleri.</text>
+
+  <g transform="translate(885, 42)">
+    <rect width="265" height="136" rx="14" fill="#0d2233" stroke="#e4b8ff" stroke-opacity="0.35"/>
+    <text x="20" y="38" fill="#e4b8ff" font-family="Consolas, monospace" font-size="13">class <tspan fill="#cbfb57">Ogrenci</tspan><tspan fill="#e9f2ee"> : Kisi {</tspan></text>
+    <text x="34" y="64" fill="#94ddff" font-family="Consolas, monospace" font-size="12.5">public string <tspan fill="#e9f2ee">Ad { get; set; }</tspan></text>
+    <text x="34" y="88" fill="#9ce9c0" font-family="Consolas, monospace" font-size="12.5">public override void <tspan fill="#f2c67d">Calis()</tspan></text>
+    <text x="20" y="114" fill="#e9f2ee" font-family="Consolas, monospace" font-size="13">}</text>
+  </g>
+</svg>
