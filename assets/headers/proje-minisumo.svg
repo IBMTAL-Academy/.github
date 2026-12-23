@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#081c27"/>
+      <stop offset="100%" stop-color="#2a2428"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#ffbb9a" stroke-opacity="0.065" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <style>
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    .radar { transform-origin: 1020px 110px; animation: spin 5s linear infinite; }
+    .p { animation: pulse 1.8s ease-in-out infinite; }
+  </style>
+  <rect width="1200" height="220" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="220" rx="18" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="218" rx="17" stroke="#ffbb9a" stroke-opacity="0.38" stroke-width="1.5"/>
+
+  <circle class="p" cx="62" cy="54" r="5" fill="#ffbb9a"/>
+  <text x="78" y="59" fill="#ffbb9a" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="2">İBMTAL ACADEMY · ROBOTİK PROJESİ</text>
+  <text x="56" y="120" fill="#f7f8f1" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1">Mini-Sumo <tspan fill="#cbfb57">Robot</tspan></text>
+  <text x="56" y="160" fill="#aec4c7" font-family="Segoe UI, Arial, sans-serif" font-size="17">Arduino Nano · 3x Kızılötesi Rakip Sensörü · QTR Çizgi Sensörü</text>
+
+  <!-- Animated Dojo Radar -->
+  <circle cx="1020" cy="110" r="72" fill="#0d252f" stroke="#cbfb57" stroke-opacity="0.55" stroke-width="2"/>
+  <circle cx="1020" cy="110" r="46" stroke="#9ce9c0" stroke-opacity="0.28" stroke-width="1.2" stroke-dasharray="5 5"/>
+  <circle cx="1020" cy="110" r="18" stroke="#ffbb9a" stroke-opacity="0.4" stroke-width="1.2"/>
+  <g class="radar">
+    <line x1="1020" y1="110" x2="1020" y2="38" stroke="#cbfb57" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="1020" cy="54" r="4.5" fill="#ffbb9a"/>
+  </g>
+  <circle cx="1020" cy="110" r="5" fill="#cbfb57"/>
+</svg>
