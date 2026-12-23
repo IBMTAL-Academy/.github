@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="186" viewBox="0 0 1200 186" fill="none">
+  <rect width="1200" height="186" rx="18" fill="#081c27" stroke="#9ce9c0" stroke-opacity="0.18" stroke-width="1.5"/>
+  <text x="36" y="36" fill="#cbfb57" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="800" letter-spacing="2.2">DEPO İSİMLENDİRME STANDARDI · KEBAB-CASE</text>
+
+  <!-- Card 1: ders- -->
+  <g transform="translate(36, 54)">
+    <rect width="268" height="106" rx="12" fill="#102b33" stroke="#cbfb57" stroke-opacity="0.38"/>
+    <rect x="0" y="0" width="268" height="4" rx="2" fill="#cbfb57"/>
+    <text x="18" y="36" fill="#cbfb57" font-family="Consolas, monospace" font-size="18" font-weight="700">ders-*</text>
+    <text x="18" y="62" fill="#e9f2ee" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Ders Materyalleri &amp; Notlar</text>
+    <text x="18" y="86" fill="#89a7a8" font-family="Consolas, monospace" font-size="11.5">ders-web-tasarim</text>
+  </g>
+
+  <!-- Card 2: proje- -->
+  <g transform="translate(322, 54)">
+    <rect width="268" height="106" rx="12" fill="#102b33" stroke="#94ddff" stroke-opacity="0.38"/>
+    <rect x="0" y="0" width="268" height="4" rx="2" fill="#94ddff"/>
+    <text x="18" y="36" fill="#94ddff" font-family="Consolas, monospace" font-size="18" font-weight="700">proje-*</text>
+    <text x="18" y="62" fill="#e9f2ee" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Öğrenci &amp; Takım Projeleri</text>
+    <text x="18" y="86" fill="#89a7a8" font-family="Consolas, monospace" font-size="11.5">proje-robotik-minisumo</text>
+  </g>
+
+  <!-- Card 3: odev- -->
+  <g transform="translate(608, 54)">
+    <rect width="268" height="106" rx="12" fill="#102b33" stroke="#9ce9c0" stroke-opacity="0.38"/>
+    <rect x="0" y="0" width="268" height="4" rx="2" fill="#9ce9c0"/>
+    <text x="18" y="36" fill="#9ce9c0" font-family="Consolas, monospace" font-size="18" font-weight="700">odev-*</text>
+    <text x="18" y="62" fill="#e9f2ee" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Sınıf Ödev &amp; Uygulamaları</text>
+    <text x="18" y="86" fill="#89a7a8" font-family="Consolas, monospace" font-size="11.5">odev-10a-csharp</text>
+  </g>
+
+  <!-- Card 4: sablon- -->
+  <g transform="translate(894, 54)">
+    <rect width="270" height="106" rx="12" fill="#102b33" stroke="#e4b8ff" stroke-opacity="0.38"/>
+    <rect x="0" y="0" width="270" height="4" rx="2" fill="#e4b8ff"/>
+    <text x="18" y="36" fill="#e4b8ff" font-family="Consolas, monospace" font-size="18" font-weight="700">sablon-*</text>
+    <text x="18" y="62" fill="#e9f2ee" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Başlangıç Şablon Repoları</text>
+    <text x="18" y="86" fill="#89a7a8" font-family="Consolas, monospace" font-size="11.5">sablon-web-vite</text>
+  </g>
+</svg>
