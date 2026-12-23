@@ -1,0 +1,64 @@
+name: "Proje Takip Kartı"
+description: "Yeni bir Bilişim/Robotik projesi başlat veya dönem projesini takip et"
+title: "[PROJE] "
+labels: ["tip: proje", "durum: planlanıyor"]
+body:
+  - type: dropdown
+    id: ders
+    attributes:
+      label: "Ders / Alan"
+      options:
+        - "Nesne Tabanlı Programlama (C#)"
+        - "Bilişim Teknolojileri Temelleri"
+        - "Robotik ve Kodlama"
+        - "Web Tasarım ve Programlama"
+        - "Siber Güvenlik"
+        - "Diğer / Serbest Proje"
+    validations:
+      required: true
+
+  - type: input
+    id: ogrenciler
+    attributes:
+      label: "Öğrenci / Ekip Üyeleri ve Sınıf"
+      placeholder: "Örn: Ali Turan (10/A), ..."
+    validations:
+      required: true
+
+  - type: input
+    id: repo
+    attributes:
+      label: "Proje Deposu (varsa)"
+      placeholder: "https://github.com/IBMTAL-Academy/proje-..."
+    validations:
+      required: false
+
+  - type: input
+    id: teslim
+    attributes:
+      label: "Hedef Teslim Tarihi"
+      placeholder: "GG.AA.YYYY"
+    validations:
+      required: true
+
+  - type: textarea
+    id: ozet
+    attributes:
+      label: "Proje Özeti ve Amaç"
+      description: "Projenin ne çözdüğünü ve hangi teknolojileri kullandığını kısaca yaz."
+      placeholder: "Kısa açıklama, kullanılacak dil/donanım..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: gorevler
+    attributes:
+      label: "Alt Görevler (Checklist)"
+      value: |
+        - [ ] Planlama ve taslak oluşturma
+        - [ ] Temel geliştirme / kodlama
+        - [ ] Test ve hata giderme
+        - [ ] README ve dokümantasyon tamamlama
+        - [ ] Sunum / teslim
+    validations:
+      required: true
