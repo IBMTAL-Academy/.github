@@ -3,13 +3,13 @@
 </div>
 
 <p align="center">
-  <a href="https://github.com/IBMTAL-Academy/proje-takip-merkezi">
+  <a href="https://github.com/IBMTAL-Academy/Proje-Takip-Merkezi">
     <img src="https://img.shields.io/badge/PROJE_TAK%C4%B0P_MERKEZ%C4%B0-081c27?style=for-the-badge&logo=github&logoColor=cbfb57&labelColor=081c27" alt="Proje Takip Merkezi" />
   </a>
-  <a href="https://github.com/IBMTAL-Academy/ders-nesne-tabanli-programlama">
+  <a href="https://github.com/IBMTAL-Academy/Ders-Nesne-Tabanli-Programlama">
     <img src="https://img.shields.io/badge/C%23_%2F_NTP_DERS%C4%B0-102b33?style=for-the-badge&logo=dotnet&logoColor=e4b8ff" alt="NTP Dersi" />
   </a>
-  <a href="https://github.com/IBMTAL-Academy/ders-robotik-kodlama">
+  <a href="https://github.com/IBMTAL-Academy/Ders-Robotik-Kodlama">
     <img src="https://img.shields.io/badge/ROBOT%C4%B0K_LAB-102b33?style=for-the-badge&logo=arduino&logoColor=94ddff" alt="Robotik" />
   </a>
   <a href="https://irfanbileydimtal.meb.k12.tr/">
@@ -28,15 +28,15 @@
 ### Proje Takibi & Geliştirme
 | Depo | Tür | Açıklama |
 | :--- | :---: | :--- |
-| [**`proje-takip-merkezi`**](https://github.com/IBMTAL-Academy/proje-takip-merkezi) | ![Takip](https://img.shields.io/badge/TAK%C4%B0P-cbfb57?style=flat-square&logoColor=081c27) | Tüm öğrenci projelerinin, haftalık görevlerin ve değerlendirme aşamalarının merkezi Issue takip alanı |
-| [**`proje-robotik-minisumo`**](https://github.com/IBMTAL-Academy/proje-robotik-minisumo) | ![Proje](https://img.shields.io/badge/PROJE-94ddff?style=flat-square) | Arduino Nano tabanlı Mini-Sumo robot kodları, QTR sensör kütüphanesi ve bağlantı şeması |
+| [**`Proje-Takip-Merkezi`**](https://github.com/IBMTAL-Academy/Proje-Takip-Merkezi) | ![Takip](https://img.shields.io/badge/TAK%C4%B0P-cbfb57?style=flat-square&logoColor=081c27) | Tüm öğrenci projelerinin, haftalık görevlerin ve değerlendirme aşamalarının merkezi Issue takip alanı |
+| [**`Proje-Robotik-MiniSumo`**](https://github.com/IBMTAL-Academy/Proje-Robotik-MiniSumo) | ![Proje](https://img.shields.io/badge/PROJE-94ddff?style=flat-square) | Arduino Nano tabanlı Mini-Sumo robot kodları, QTR sensör kütüphanesi ve bağlantı şeması |
 
 ### Ders Materyalleri
 | Depo | Tür | Açıklama |
 | :--- | :---: | :--- |
-| [**`ders-nesne-tabanli-programlama`**](https://github.com/IBMTAL-Academy/ders-nesne-tabanli-programlama) | ![Ders](https://img.shields.io/badge/DERS-e4b8ff?style=flat-square) | Nesne Tabanlı Programlama (C#) çalışma soruları, proje rehberleri ve sınav hazırlık notları |
-| [**`ders-bilisim-temelleri`**](https://github.com/IBMTAL-Academy/ders-bilisim-temelleri) | ![Ders](https://img.shields.io/badge/DERS-9ce9c0?style=flat-square) | Bilişim Teknolojileri dersi haftalık işlenen içerikler ve uygulama arşivi |
-| [**`ders-robotik-kodlama`**](https://github.com/IBMTAL-Academy/ders-robotik-kodlama) | ![Ders](https://img.shields.io/badge/DERS-94ddff?style=flat-square) | Robotik ve Kodlama dersi sensör rehberleri, örnek devreler ve proje dizini |
+| [**`Ders-Nesne-Tabanli-Programlama`**](https://github.com/IBMTAL-Academy/Ders-Nesne-Tabanli-Programlama) | ![Ders](https://img.shields.io/badge/DERS-e4b8ff?style=flat-square) | Nesne Tabanlı Programlama (C#) çalışma soruları, proje rehberleri ve sınav hazırlık notları |
+| [**`Ders-Bilisim-Temelleri`**](https://github.com/IBMTAL-Academy/Ders-Bilisim-Temelleri) | ![Ders](https://img.shields.io/badge/DERS-9ce9c0?style=flat-square) | Bilişim Teknolojileri dersi haftalık işlenen içerikler ve uygulama arşivi |
+| [**`Ders-Robotik-Kodlama`**](https://github.com/IBMTAL-Academy/Ders-Robotik-Kodlama) | ![Ders](https://img.shields.io/badge/DERS-94ddff?style=flat-square) | Robotik ve Kodlama dersi sensör rehberleri, örnek devreler ve proje dizini |
 
 > **Not:** Özel (`private`) depolar yalnızca organizasyona ekli öğrenci ve öğretmenler tarafından görüntülenebilir.
 
