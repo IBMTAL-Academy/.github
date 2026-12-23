@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071a23"/>
+      <stop offset="100%" stop-color="#133a35"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#cbfb57" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <style>
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @keyframes barGrow { 0%, 100% { width: 140px; } 50% { width: 196px; } }
+    .p { animation: pulse 2s ease-in-out infinite; }
+    .bar { animation: barGrow 4s ease-in-out infinite; }
+  </style>
+  <rect width="1200" height="220" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="220" rx="18" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="218" rx="17" stroke="#cbfb57" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <circle class="p" cx="62" cy="54" r="5" fill="#cbfb57"/>
+  <text x="78" y="59" fill="#cbfb57" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="2">İBMTAL ACADEMY · MERKEZİ KOORDİNASYON</text>
+  <text x="56" y="120" fill="#f7f8f1" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="-1">Proje Takip <tspan fill="#cbfb57">Merkezi</tspan></text>
+  <text x="56" y="160" fill="#aec4c7" font-family="Segoe UI, Arial, sans-serif" font-size="17">Okul bilişim projeleri, haftalık ödev teslimleri ve ekip görev panosu.</text>
+
+  <!-- Mini Kanban Graphic -->
+  <g transform="translate(860, 42)">
+    <rect width="290" height="136" rx="14" fill="#0d2630" stroke="#9ce9c0" stroke-opacity="0.3"/>
+    <text x="18" y="28" fill="#9ce9c0" font-family="Consolas, monospace" font-size="11" font-weight="700">AKTİF SPRINT / TAKİP</text>
+    <rect x="18" y="44" width="254" height="12" rx="6" fill="#183b45"/>
+    <rect class="bar" x="18" y="44" width="165" height="12" rx="6" fill="#cbfb57"/>
+    <rect x="18" y="72" width="76" height="44" rx="8" fill="#13333d" stroke="#94ddff" stroke-opacity="0.4"/>
+    <text x="56" y="92" text-anchor="middle" fill="#94ddff" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700">PLANLA</text>
+    <text x="56" y="108" text-anchor="middle" fill="#e9f2ee" font-family="Consolas, monospace" font-size="11">Issue</text>
+    <rect x="106" y="72" width="76" height="44" rx="8" fill="#13333d" stroke="#fbca04" stroke-opacity="0.4"/>
+    <text x="144" y="92" text-anchor="middle" fill="#fbca04" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700">GELİŞTİR</text>
+    <text x="144" y="108" text-anchor="middle" fill="#e9f2ee" font-family="Consolas, monospace" font-size="11">Branch</text>
+    <rect x="194" y="72" width="78" height="44" rx="8" fill="#153930" stroke="#cbfb57" stroke-opacity="0.55"/>
+    <text x="233" y="92" text-anchor="middle" fill="#cbfb57" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700">TESLİM</text>
+    <text x="233" y="108" text-anchor="middle" fill="#e9f2ee" font-family="Consolas, monospace" font-size="11">PR ✓</text>
+  </g>
+</svg>
