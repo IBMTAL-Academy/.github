@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Proje Takip Merkezi
+    url: https://github.com/IBMTAL-Academy/proje-takip-merkezi
+    about: Yeni okul projesi kaydı ve haftalık ilerleme takibi için merkezi repo
+  - name: İrfan Bileydi MTAL Resmî Sitesi
+    url: https://irfanbileydimtal.meb.k12.tr/
+    about: Resmî okul duyuruları ve eğitim alanları bilgisi
